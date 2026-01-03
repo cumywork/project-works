@@ -1,0 +1,12 @@
+{
+  "name": "project-works",
+  "version": "0.1.0",
+  "description": "Initial Node.js project",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test": "echo \"No tests specified\" && exit 0"
+  },
+  "author": "cumywork",
+  "license": "MIT"
+}
